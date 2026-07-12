@@ -8,11 +8,11 @@ import { StyleProvider } from "@/components/ui/StyleProvider";
 export default function Layout() {
   const navItems = [
   {
-    "name": "Home",
+    "name": "Accueil",
     "href": "#"
   },
   {
-    "name": "About",
+    "name": "À propos",
     "href": "#about"
   },
   {
@@ -24,16 +24,16 @@ export default function Layout() {
     "href": "#contact"
   },
   {
-    "name": "Hero",
-    "href": "#hero"
-  },
-  {
-    "name": "Gallery",
+    "name": "Galerie",
     "href": "#gallery"
   },
   {
-    "name": "Metrics",
-    "href": "#metrics"
+    "name": "Témoignages",
+    "href": "#testimonials"
+  },
+  {
+    "name": "FAQ",
+    "href": "#faq"
   }
 ];
 
@@ -44,7 +44,7 @@ export default function Layout() {
         <NavbarDropdown
       logo="Clean REK ⚡️"
       ctaButton={{
-        text: "Get Quote",
+        text: "Soumission",
         href: "#contact",
       }}
      navItems={navItems} />
@@ -60,11 +60,11 @@ export default function Layout() {
           title: "Services",
           items: [
             {
-              label: "Kitchen Exhaust",
+              label: "Hottes de cuisine",
               href: "#",
             },
             {
-              label: "Office Cleaning",
+              label: "Entretien des bureaux",
               href: "#",
             },
             {
@@ -74,10 +74,10 @@ export default function Layout() {
           ],
         },
         {
-          title: "Company",
+          title: "Entreprise",
           items: [
             {
-              label: "About Us",
+              label: "À propos",
               href: "#about",
             },
             {
@@ -85,20 +85,20 @@ export default function Layout() {
               href: "#contact",
             },
             {
-              label: "Privacy Policy",
+              label: "Politique de confidentialité",
               href: "#",
             },
           ],
         },
       ]}
-      copyright="© 2024 Clean REK Inc. All rights reserved."
+      copyright="© 2024 Clean REK Inc. Tous droits réservés."
       links={[
         {
-          label: "Privacy",
+          label: "Confidentialité",
           href: "#",
         },
         {
-          label: "Terms",
+          label: "Conditions",
           href: "#",
         },
       ]}
