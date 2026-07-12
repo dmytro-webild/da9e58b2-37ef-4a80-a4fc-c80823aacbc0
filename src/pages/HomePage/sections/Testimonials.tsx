@@ -10,34 +10,12 @@ export default function TestimonialsSection(): React.JSX.Element {
     <div id="testimonials" data-section="testimonials">
         <SectionErrorBoundary name="testimonials">
               <TestimonialRatingCards
-          tag="Témoignages"
-          title="Ce que nos clients disent de nous"
-          description="Découvrez pourquoi nos clients nous font confiance pour leurs besoins de nettoyage commercial et industriel."
-          testimonials={[
-            {
-              name: "Client Restaurant",
-              role: "Propriétaire",
-              quote: "Il a parfaitement nettoyé les hottes de la cuisine de notre restaurant. Travail rapide, professionnel et impeccable. Nous le recommandons sans hésiter.",
-              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-confident-young-businessman-with-his-arms-crossed_23-2148176206.jpg"
-            },
-            {
-              name: "Gestionnaire de bureau",
-              role: "Directeur des opérations",
-              quote: "Service très professionnel et rapide. Les bureaux de notre entreprise sont toujours impeccables. Nous sommes entièrement satisfaits.",
-              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-mid-adult-female-leader-standing-smiling_1262-15051.jpg"
-            },
-            {
-              name: "Client de longue date",
-              role: "Gérant",
-              quote: "Cela fait maintenant 4 ans que nous faisons affaire avec Clean REK. Le service est toujours aussi professionnel, ponctuel et de grande qualité.",
-              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/man-with-tablet-working-logistic_23-2148886823.jpg"
-            }
-          ]}
-          textAnimation="fade-blur"
-        />
+        tag="Témoignages"
+        title="Ce que nos clients disent de nous"
+        description="Découvrez pourquoi nos clients nous font confiance pour leurs besoins de nettoyage commercial et industriel."
+        testimonials={[{"name":"Client Restaurant","rating":5,"imageSrc":"http://img.b2bpic.net/free-photo/portrait-confident-young-businessman-with-his-arms-crossed_23-2148176206.jpg","quote":"Nous avons fait nettoyer les hottes et les conduits de notre restaurant. Le travail a été effectué rapidement, proprement et sans perturber nos opérations. L’équipe a aussi pris le temps de protéger les équipements avant de commencer.","role":"Propriétaire"},{"role":"Directeur des opérations","imageSrc":"http://img.b2bpic.net/free-photo/portrait-happy-mid-adult-female-leader-standing-smiling_1262-15051.jpg","quote":"Nous faisons appel à Clean REK pour l’entretien de nos bureaux. L’équipe est ponctuelle, discrète et très professionnelle. Les espaces sont toujours propres lorsque nous arrivons le matin.","rating":5,"name":"Gestionnaire de bureau"},{"role":"Gérant","name":"Client Commerce","rating":5,"imageSrc":"http://img.b2bpic.net/free-photo/man-with-tablet-working-logistic_23-2148886823.jpg","quote":"Service très efficace pour le nettoyage de notre commerce. Ils ont respecté l’horaire prévu et le résultat était impeccable. La communication a été simple du début à la fin."},{"quote":"Cela fait plusieurs années que nous faisons affaire avec eux pour l’entretien de nos locaux. La qualité du service est demeurée constante et l’équipe est toujours fiable.","imageSrc":"http://img.b2bpic.net/free-photo/portrait-smiling-young-man-looking-camera_23-2148176208.jpg","name":"Client de longue date","rating":5,"role":"Administrateur"},{"role":"Chef cuisinier","name":"Client Cuisine","rating":5,"quote":"Le dégraissage de la hotte et des équipements de cuisine a été très bien fait. L’équipe a laissé les lieux propres après son passage et nous a montré les photos avant et après.","imageSrc":"http://img.b2bpic.net/free-photo/portrait-happy-young-woman-looking-camera_23-2148176207.jpg"}]}
+        textAnimation="fade-blur"
+      />
         </SectionErrorBoundary>
       </div>
   );
