@@ -2,38 +2,39 @@
 // file as the canonical source for the "testimonials" section.
 
 import React from 'react';
-import TestimonialTrustCard from '@/components/sections/testimonial/TestimonialTrustCard';
+import TestimonialRatingCards from '@/components/sections/testimonial/TestimonialRatingCards';
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 
 export default function TestimonialsSection(): React.JSX.Element {
   return (
     <div id="testimonials" data-section="testimonials">
         <SectionErrorBoundary name="testimonials">
-              <TestimonialTrustCard
-          quote="Clean REK has completely transformed the cleanliness of our kitchen exhaust system. Extremely professional and reliable results."
-          rating={5}
-          author="Mark D., Restaurant Owner"
-          avatars={[
+              <TestimonialRatingCards
+          tag="Témoignages"
+          title="Ce que nos clients disent de nous"
+          description="Découvrez pourquoi nos clients nous font confiance pour leurs besoins de nettoyage commercial et industriel."
+          testimonials={[
             {
-              name: "Client 1",
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-confident-young-businessman-with-his-arms-crossed_23-2148176206.jpg",
+              name: "Client Restaurant",
+              role: "Propriétaire",
+              quote: "Il a parfaitement nettoyé les hottes de la cuisine de notre restaurant. Travail rapide, professionnel et impeccable. Nous le recommandons sans hésiter.",
+              rating: 5,
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-confident-young-businessman-with-his-arms-crossed_23-2148176206.jpg"
             },
             {
-              name: "Client 2",
-              imageSrc: "http://img.b2bpic.net/free-photo/concentrated-young-afro-american-barber-wearing-uniform-holding-clipboard-writing-it-with-pencil-isolated-olive-green-wall-with-copy-space_141793-112819.jpg",
+              name: "Gestionnaire de bureau",
+              role: "Directeur des opérations",
+              quote: "Service très professionnel et rapide. Les bureaux de notre entreprise sont toujours impeccables. Nous sommes entièrement satisfaits.",
+              rating: 5,
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-mid-adult-female-leader-standing-smiling_1262-15051.jpg"
             },
             {
-              name: "Client 3",
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-mid-adult-female-leader-standing-smiling_1262-15051.jpg",
-            },
-            {
-              name: "Client 4",
-              imageSrc: "http://img.b2bpic.net/free-photo/man-with-tablet-working-logistic_23-2148886823.jpg",
-            },
-            {
-              name: "Client 5",
-              imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-working-laptop-sitting-office-suit-waiting-client-preparing-documentation_1258-194491.jpg",
-            },
+              name: "Client de longue date",
+              role: "Gérant",
+              quote: "Cela fait maintenant 4 ans que nous faisons affaire avec Clean REK. Le service est toujours aussi professionnel, ponctuel et de grande qualité.",
+              rating: 5,
+              imageSrc: "http://img.b2bpic.net/free-photo/man-with-tablet-working-logistic_23-2148886823.jpg"
+            }
           ]}
           textAnimation="fade-blur"
         />
