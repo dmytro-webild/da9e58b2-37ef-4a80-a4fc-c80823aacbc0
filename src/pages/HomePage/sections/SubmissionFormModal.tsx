@@ -4,7 +4,7 @@ import Input from '@/components/ui/Input';
 import Button from '@/components/ui/Button';
 import TextAnimation from '@/components/ui/TextAnimation';
 
-export default function SubmissionFormModal({ trigger }: { trigger: React.ReactNode }) {
+export default function SubmissionFormModal({ trigger }: { trigger?: React.ReactNode }) {
   const [formData, setFormData] = useState({
     name: '',
     company: '',
@@ -13,21 +13,22 @@ export default function SubmissionFormModal({ trigger }: { trigger: React.ReactN
   });
   const [isSubmitted, setIsSubmitted] = useState(false);
 
-  const handleChange = (e: any) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    console.log('Form submitted:', formData);
-    setIsSubmitted(true);
-  };
+    console.log('Form submitted:', formData); setIsSubmitted(true); }; const defaultTrigger = ( <div className="w-content-width mx-auto flex justify-center">
+      <Button text="Obtenir une soumission gratuite" variant="primary" />
+    </div>
+  );
 
   return (
     <div data-webild-section="submission-form-modal" id="submission-form-modal">
-      <Modal trigger={trigger} title="" className="max-w-4xl p-0 overflow-hidden">
+      <Modal trigger={trigger || defaultTrigger} title="" className="max-w-content-width p-0 overflow-hidden">
         <div className="flex flex-col md:flex-row h-full">
-          <div className="flex-1 p-8 md:p-12 bg-background flex flex-col justify-center">
+          <div className="flex-1 p-8 bg-background flex flex-col justify-center">
             {!isSubmitted ? (
               <>
                 <TextAnimation
@@ -82,7 +83,7 @@ export default function SubmissionFormModal({ trigger }: { trigger: React.ReactN
                 </form>
               </>
             ) : (
-              <div className="text-center py-12">
+              <div className="text-center">
                 <TextAnimation
                   text="Merci !"
                   variant="fade-blur"
@@ -96,7 +97,7 @@ export default function SubmissionFormModal({ trigger }: { trigger: React.ReactN
               </div>
             )}
           </div>
-          <div className="flex-1 bg-primary-cta p-8 md:p-12 text-primary-cta-text flex flex-col justify-center relative overflow-hidden">
+          <div className="flex-1 bg-primary-cta p-8 text-primary-cta-text flex flex-col justify-center relative overflow-hidden">
             <div className="relative z-10">
               <h3 className="text-3xl md:text-4xl font-bold mb-8">Contactez-nous !</h3>
               <div className="space-y-6 text-lg">
