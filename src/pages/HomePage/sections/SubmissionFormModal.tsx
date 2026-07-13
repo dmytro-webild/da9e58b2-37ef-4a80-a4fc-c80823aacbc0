@@ -19,7 +19,9 @@ export default function SubmissionFormModal({ trigger }: { trigger?: React.React
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    console.log('Form submitted:', formData); setIsSubmitted(true); }; const defaultTrigger = ( <div className="w-content-width mx-auto flex justify-center">
+    window.location.href = `mailto:rekikwalaeddine@gmail.com?subject=Nouvelle soumission de ${encodeURIComponent(formData.name)}&body=Nom: ${encodeURIComponent(formData.name)}%0AEntreprise: ${encodeURIComponent(formData.company)}%0ATéléphone: ${encodeURIComponent(formData.phone)}%0ACourriel: ${encodeURIComponent(formData.email)}`;
+    setIsSubmitted(true); 
+  }; const defaultTrigger = ( <div className="w-content-width mx-auto flex justify-center">
       <Button text="Obtenir une soumission gratuite" variant="primary" />
     </div>
   );
@@ -102,10 +104,9 @@ export default function SubmissionFormModal({ trigger }: { trigger?: React.React
               <h3 className="text-3xl md:text-4xl font-bold mb-8">Contactez-nous !</h3>
               <div className="space-y-6 text-lg">
                 <p className="font-semibold text-2xl">514 207-1842</p>
-                <p>rekikwalaeddine@gmail.com</p>
                 <p className="leading-relaxed">
-                  2500, rue Jean-Perrin, bur. 255,<br />
-                  (Québec) G2C 1X1
+                  522 C Rue des Forges,<br />
+                  Trois-Rivières, QC G9A 2H5
                 </p>
               </div>
             </div>
