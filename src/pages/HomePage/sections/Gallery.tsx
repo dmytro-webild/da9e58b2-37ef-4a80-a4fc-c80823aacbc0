@@ -109,8 +109,32 @@ const GalleryInline = () => {
 
 export default function GallerySection() {
   return (
-    <div data-webild-section="gallery" data-section="gallery" id="gallery">
-      <GalleryInline />
-    </div>
+    <section data-webild-section="gallery" data-section="gallery" id="gallery" className="py-24 bg-background">
+      <div className="w-content-width mx-auto">
+        <div className="text-center mb-16">
+          <span className="inline-block py-1 px-3 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4">
+            Galerie
+          </span>
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
+            Résultats avant et après
+          </h2>
+          <p className="text-foreground/60 max-w-2xl mx-auto">
+            Voyez la différence Clean REK à travers nos résultats professionnels.
+          </p>
+        </div>
+        
+        <div className="max-w-5xl mx-auto">
+          <div className="card p-4 rounded-3xl overflow-hidden border border-white/5">
+            <div className="relative rounded-2xl overflow-hidden bg-black/20">
+              <img 
+                src="https://storage.googleapis.com/webild/users/user_3GNvpXYhR2sEFSTbOJmCVMqx5cH/uploaded-1783905035646-d71yesio.png" 
+                alt="Résultat avant et après" 
+                className="w-full h-auto object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   );
 }
