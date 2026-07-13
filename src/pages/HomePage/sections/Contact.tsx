@@ -3,6 +3,9 @@
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import TextAnimation from "@/components/ui/TextAnimation";
 import Button from "@/components/ui/Button";
+import Modal from "@/components/ui/Modal";
+import Input from "@/components/ui/Input";
+import { useState } from "react";
 
 const primaryButton = {
   href: "mailto:rekikwalaeddine@gmail.com",
